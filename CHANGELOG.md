@@ -1,3 +1,9 @@
+## [1.1.158](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.157...1.1.158) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([97b34ee](https://github.com/salesforcecli/plugin-data-seeding/commit/97b34ee049c5b03e20f958c5afd375ef06f7dd90))
+
 ## [1.1.157](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.156...1.1.157) (2026-12-06)
 
 ### Bug Fixes
