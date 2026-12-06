@@ -1,3 +1,9 @@
+## [1.1.157](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.156...1.1.157) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([63cdf71](https://github.com/salesforcecli/plugin-data-seeding/commit/63cdf71c3c2ba35a4dbf63f046014daf5cab4931))
+
 ## [1.1.156](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.155...1.1.156) (2026-12-06)
 
 ### Bug Fixes
