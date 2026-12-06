@@ -1,3 +1,9 @@
+## [1.1.156](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.155...1.1.156) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([adee883](https://github.com/salesforcecli/plugin-data-seeding/commit/adee88385ad32d137362733160b5a5242af6ece5))
+
 ## [1.1.155](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.154...1.1.155) (2026-11-16)
 
 ### Bug Fixes
