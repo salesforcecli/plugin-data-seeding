@@ -1,3 +1,9 @@
+## [1.1.159](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.158...1.1.159) (2026-12-07)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.12 to 5.1.15 ([44c377a](https://github.com/salesforcecli/plugin-data-seeding/commit/44c377a087432447e35248914a21b1972c275417))
+
 ## [1.1.158](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.157...1.1.158) (2026-12-06)
 
 ### Bug Fixes
