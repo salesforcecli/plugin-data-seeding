@@ -1,3 +1,9 @@
+## [1.1.162](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.161...1.1.162) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([c53f718](https://github.com/salesforcecli/plugin-data-seeding/commit/c53f7188ff1a1f90f3973447e5bc47a840bb48af))
+
 ## [1.1.161](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.160...1.1.161) (2026-12-13)
 
 ### Bug Fixes
