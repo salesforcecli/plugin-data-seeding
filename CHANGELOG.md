@@ -1,3 +1,9 @@
+## [1.1.161](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.160...1.1.161) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump form-data from 4.0.6 to 4.0.7 ([d7a8ecf](https://github.com/salesforcecli/plugin-data-seeding/commit/d7a8ecffcff04c976609bfc07eddd6f5d8d69619))
+
 ## [1.1.160](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.159...1.1.160) (2026-12-13)
 
 ### Bug Fixes
