@@ -1,3 +1,9 @@
+## [1.1.163](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.162...1.1.163) (2026-12-15)
+
+### Bug Fixes
+
+- **deps:** bump browserslist from 4.28.2 to 4.29.6 ([341455a](https://github.com/salesforcecli/plugin-data-seeding/commit/341455a6f6e0c1305a6af6897db8136c5b682a1a))
+
 ## [1.1.162](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.161...1.1.162) (2026-12-13)
 
 ### Bug Fixes
