@@ -1,3 +1,9 @@
+## [1.1.165](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.164...1.1.165) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/multi-stage-output from 1.0.9 to 1.0.13 ([fde7f6e](https://github.com/salesforcecli/plugin-data-seeding/commit/fde7f6e445cf70b4a87939153b6d85e3acccfe98))
+
 ## [1.1.164](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.163...1.1.164) (2026-12-20)
 
 ### Bug Fixes
