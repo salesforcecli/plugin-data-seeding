@@ -1,3 +1,9 @@
+## [1.1.164](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.163...1.1.164) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.14 to 13.0.15 ([fbe9e15](https://github.com/salesforcecli/plugin-data-seeding/commit/fbe9e1519fffb6b11b17681ffa1f8d0054ad79ea))
+
 ## [1.1.163](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.162...1.1.163) (2026-12-15)
 
 ### Bug Fixes
