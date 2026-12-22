@@ -1,3 +1,9 @@
+## [1.1.166](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.165...1.1.166) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([c2ec849](https://github.com/salesforcecli/plugin-data-seeding/commit/c2ec849ff42f85fed1d2cbdd5de3c47cccde9f90))
+
 ## [1.1.165](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.164...1.1.165) (2026-12-20)
 
 ### Bug Fixes
