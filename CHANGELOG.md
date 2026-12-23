@@ -1,3 +1,9 @@
+## [1.1.167](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.166...1.1.167) (2026-12-23)
+
+### Bug Fixes
+
+- **deps:** bump es-toolkit from 1.52.0 to 1.54.0 ([0ded56b](https://github.com/salesforcecli/plugin-data-seeding/commit/0ded56be19776854281d920e98b0420527e3519e))
+
 ## [1.1.166](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.165...1.1.166) (2026-12-22)
 
 ### Bug Fixes
