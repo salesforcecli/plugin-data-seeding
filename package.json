@@ -28,7 +28,7 @@
     "eslint-plugin-sf-plugin": "^3.0.4",
     "oclif": "^5.0.2",
     "ts-node": "^10.9.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.0"
   },
   "engines": {
