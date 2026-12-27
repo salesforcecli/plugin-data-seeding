@@ -1,3 +1,9 @@
+## [1.1.169](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.168...1.1.169) (2026-12-27)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([89342c1](https://github.com/salesforcecli/plugin-data-seeding/commit/89342c1f002900c86d0d120684bcca38541039c8))
+
 ## [1.1.168](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.167...1.1.168) (2026-12-27)
 
 ### Bug Fixes
