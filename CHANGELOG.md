@@ -1,3 +1,9 @@
+## [1.1.172](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.171...1.1.172) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([b608234](https://github.com/salesforcecli/plugin-data-seeding/commit/b608234b3740f49b650d62d7cc625ac0531dea09))
+
 ## [1.1.171](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.170...1.1.171) (2027-01-01)
 
 ### Bug Fixes
