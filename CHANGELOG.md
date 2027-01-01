@@ -1,3 +1,9 @@
+## [1.1.170](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.169...1.1.170) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 ([1111f3a](https://github.com/salesforcecli/plugin-data-seeding/commit/1111f3af2188e84ed83537f4dc0a4781e3d5dd06))
+
 ## [1.1.169](https://github.com/salesforcecli/plugin-data-seeding/compare/1.1.168...1.1.169) (2026-12-27)
 
 ### Bug Fixes
